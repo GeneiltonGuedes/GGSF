@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GGSF Solutions | Soluções Tecnológicas Sob Medida</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" href="Imagens/Favicon_GGSF.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <header class="fixed w-full bg-white shadow-md z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                
+                <span class="text-xl font-bold text-purple-900">GGSF Solutions</span>
+            </div>
+            
+            <!-- Menu Desktop -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#inicio" class="text-purple-900 hover:text-purple-700 font-medium">Início</a>
+                <a href="#sobre" class="text-gray-600 hover:text-purple-700 font-medium">Sobre</a>
+                <a href="#servicos" class="text-gray-600 hover:text-purple-700 font-medium">Serviços</a>
+                <a href="#portfolio" class="text-gray-600 hover:text-purple-700 font-medium">Portfólio</a>
+                <a href="#contato" class="text-gray-600 hover:text-purple-700 font-medium">Contato</a>
+            </nav>
+            
+            <!-- Botão Mobile -->
+            <button id="botao-menu-celular" class="md:hidden text-purple-900">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+        
+        <!-- Menu Mobile -->
+        <div id="menu-celular" class="hidden md:hidden bg-white py-4 px-4 shadow-lg max-h-screen overflow-y-auto">
+            <div class="flex flex-col space-y-4">
+                <a href="#inicio" class="text-purple-900 hover:text-purple-700 font-medium">Início</a>
+                <a href="#sobre" class="text-gray-600 hover:text-purple-700 font-medium">Sobre</a>
+                <a href="#servicos" class="text-gray-600 hover:text-purple-700 font-medium">Serviços</a>
+                <a href="#portfolio" class="text-gray-600 hover:text-purple-700 font-medium">Portfólio</a>
+                <a href="#contato" class="text-gray-600 hover:text-purple-700 font-medium">Contato</a>
+            </div> 
+        </div>
+    </header>
+
+    <section id="inicio" class="pt-24 pb-16 md:pt-32 md:pb-24 fundo-roxo text-white">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold mb-6">Soluções Tecnológicas Sob Medida</h1>
+                <p class="text-xl mb-8">Infraestrutura de TI, desenvolvimento web, automação e segurança eletrônica para sua empresa ou residência.</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#contato" class="bg-white text-purple-900 hover:bg-gray-100 font-bold py-3 px-6 rounded-lg text-center transition-all">Fale Conosco</a>
+                    <a href="#servicos" class="border-2 border-white text-white hover:bg-white hover:text-purple-900 font-bold py-3 px-6 rounded-lg text-center transition-all">Nossos Serviços</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <img src="Imagens/Logo_Ggsf.png" alt="Tecnologia GGSF" class="rounded-lg max-w-full h-auto">
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-purple-900 mb-4">Sobre a GGSF</h2>
+                <div class="w-20 h-1 bg-purple-700 mx-auto"></div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Equipe GGSF" class="rounded-lg shadow-lg w-full">
+                </div>
+                <div class="md:w-1/2">
+                    <p class="text-lg mb-6 text-gray-700">
+                        A GGSF Solutions é movida pela inovação. Oferecemos soluções tecnológicas completas para empresas e residências, com foco em qualidade, segurança e praticidade. Com uma equipe altamente qualificada, garantimos entregas eficientes em infraestrutura, desenvolvimento e automação, além de projetos robustos de segurança eletrônica.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
+                        <div class="flex items-start">
+                            <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-lightbulb text-purple-700 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-purple-900 mb-1">Inovação</h3>
+                                <p class="text-gray-600">Soluções tecnológicas de ponta para seu negócio ou residência.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-shield-alt text-purple-700 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-purple-900 mb-1">Segurança</h3>
+                                <p class="text-gray-600">Sistemas completos para proteger o que é importante para você.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-cogs text-purple-700 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-purple-900 mb-1">Automação</h3>
+                                <p class="text-gray-600">Torne sua rotina mais prática com nossos sistemas inteligentes.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-headset text-purple-700 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-purple-900 mb-1">Suporte</h3>
+                                <p class="text-gray-600">Assistência técnica especializada sempre que precisar.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-purple-900 mb-4">Nossos Serviços</h2>
+                <div class="w-20 h-1 bg-purple-700 mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-md p-6 cartao-servico transition-all hover-roxo group">
+                    <div class="bg-purple-100 p-4 rounded-full inline-block mb-4">
+                        <i class="fas fa-network-wired text-purple-700 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-purple-900 mb-3">Infraestrutura de TI</h3>
+                    <p class="text-gray-600 mb-4 group-hover:text-white">Montagem completa de infraestrutura com cabeamento estruturado, redes e servidores para sua empresa.</p>
+                    <ul class="text-gray-600 space-y-2 group-hover:text-white">
+                        <li class="flex items-center"><i class="fas fa-check text-purple-700 mr-2"></i> Cabeamento estruturado</li>
+                        <li class="flex items-center"><i class="fas fa-check text-purple-700 mr-2"></i> Redes corporativas</li>
+                        <li class="flex items-center"><i class="fas fa-check text-purple-700 mr-2"></i> Configuração de servidores</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md p-6 cartao-servico transition-all hover-roxo">
+                    <div class="bg-purple-100 p-4 rounded-full inline-block mb-4">
+                        <i class="fas fa-code text-purple-700 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-purple-900 mb-3">Desenvolvimento Web</h3>
+                    <p class="text-gray-600 mb-4 group-hover:text-white">Criação de sites e aplicativos modernos, responsivos e otimizados para resultados.</p>
+                    <ul class="text-gray-600 space-y-2 group-hover:text-white">
+                        <li class="flex items-center"><i class="fas fa-check text-purple-700 mr-2"></i> Websites institucionais</li>
+                        <li class="flex items-center"><i class="fas fa-check text-purple-700 mr-2"></i> Lojas virtuais</li>
+                        <li class="flex items-center"><i class="fas fa-check text-purple-700 mr-2"></i> Aplicativos mobile</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md p-6 cartao-servico transition-all hover-roxo">
+                    <div class="bg-purple-100 p-4 rounded-full inline-block mb-4">
+                        <i class="fas fa-home text-purple-700 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-purple-900 mb-3">Automação Residencial</h3>
+                    <p class="text-gray-600 mb-4 group-hover:text-white">Torne sua casa inteligente com sistemas de controle por voz, sensores e iluminação automatizada.</p>
+                    <ul class="text-gray-600 space-y-2 group-hover:text-white">
+                        <li class="flex items-center"><i class="fas fa-check text-purple-700 mr-2"></i> Controle por voz</li>
+                        <li class="flex items-center"><i class="fas fa-check text-purple-700 mr-2"></i> Sensores inteligentes</li>
+                        <li class="flex items-center"><i class="fas fa-check text-purple-700 mr-2"></i> Iluminação automatizada</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md p-6 cartao-servico transition-all hover-roxo">
+                    <div class="bg-purple-100 p-4 rounded-full inline-block mb-4">
+                        <i class="fas fa-camera text-purple-700 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-purple-900 mb-3">Câmeras de Segurança</h3>
+                    <p class="text-gray-600 mb-4 group-hover:text-white">Sistemas completos de monitoramento com câmeras de alta resolução e gravação em nuvem.</p>
+                    <ul class="text-gray-600 space-y-2 group-hover:text-white">
+                        <li class="flex items-center"><i class="fas fa-check text-purple-700 mr-2"></i> Câmeras IP</li>
+                        <li class="flex items-center"><i class="fas fa-check text-purple-700 mr-2"></i> Monitoramento 24h</li>
+                        <li class="flex items-center"><i class="fas fa-check text-purple-700 mr-2"></i> Acesso remoto</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md p-6 cartao-servico transition-all hover-roxo">
+                    <div class="bg-purple-100 p-4 rounded-full inline-block mb-4">
+                        <i class="fas fa-shield-alt text-purple-700 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-purple-900 mb-3">Sistemas de Alarmes</h3>
+                    <p class="text-gray-600 mb-4 group-hover:text-white">Proteção completa para sua residência ou empresa com sistemas de alarme de última geração.</p>
+                    <ul class="text-gray-600 space-y-2 group-hover:text-white">
+                        <li class="flex items-center"><i class="fas fa-check text-purple-700 mr-2"></i> Sensores de movimento</li>
+                        <li class="flex items-center"><i class="fas fa-check text-purple-700 mr-2"></i> Central de monitoramento</li>
+                        <li class="flex items-center"><i class="fas fa-check text-purple-700 mr-2"></i> Cercas elétricas</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md p-6 cartao-servico transition-all hover-roxo">
+                    <div class="bg-purple-100 p-4 rounded-full inline-block mb-4">
+                        <i class="fas fa-robot text-purple-700 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-purple-900 mb-3">Portões Automáticos</h3>
+                    <p class="text-gray-600 mb-4 group-hover:text-white">Instalação e manutenção de portões automáticos com tecnologia moderna e segurança.</p>
+                    <ul class="text-gray-600 space-y-2 group-hover:text-white">
+                        <li class="flex items-center"><i class="fas fa-check text-purple-700 mr-2"></i> Portões deslizantes</li>
+                        <li class="flex items-center"><i class="fas fa-check text-purple-700 mr-2"></i> Controle por biometria</li>
+                        <li class="flex items-center"><i class="fas fa-check text-purple-700 mr-2"></i> Abertura por aplicativo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-purple-900 mb-4">Nosso Portfólio</h2>
+                <div class="w-20 h-1 bg-purple-700 mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="rounded-lg overflow-hidden shadow-lg transition-all hover:shadow-xl">
+                    <img src="Imagens/Cabeamento.png" alt="Infraestrutura de TI" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-purple-900 mb-2">Infraestrutura Corporativa</h3>
+                        <p class="text-gray-600 mb-4">Cabeamento estruturado e rede para empresa de logística em Paulista.</p>
+                        <span class="inline-block bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">Infraestrutura</span>
+                    </div>
+                </div>
+                
+                <div class="rounded-lg overflow-hidden shadow-lg transition-all hover:shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1528&q=80" alt="Website" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-purple-900 mb-2">Mãos que aliviam</h3>
+                        <p class="text-gray-600 mb-4">Site para um instituto de terapias holisticas em Itamaracá.</p>
+                        <span class="inline-block bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">Desenvolvimento</span>
+                    </div>
+                </div>
+                
+                <div class="rounded-lg overflow-hidden shadow-lg transition-all hover:shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1558002038-1055907df827?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Automação Residencial" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-purple-900 mb-2">Casa Inteligente</h3>
+                        <p class="text-gray-600 mb-4">Automação completa para residência em condomínio de luxo no Recife.</p>
+                        <span class="inline-block bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">Automação</span>
+                    </div>
+                </div>
+                
+                <div class="rounded-lg overflow-hidden shadow-lg transition-all hover:shadow-xl">
+                    <img src="https://institucional.andra.com.br/wp-content/uploads/2024/02/Cameras-de-seguranca-como-escolher-e-posicionar-corretamente.jpg" alt="Segurança" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-purple-900 mb-2">Sistema de Segurança</h3>
+                        <p class="text-gray-600 mb-4">Instalação de câmeras e alarmes para rede de armazens em Abreu e Lima.</p>
+                        <span class="inline-block bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">Segurança</span>
+                    </div>
+                </div>
+                
+                <div class="rounded-lg overflow-hidden shadow-lg transition-all hover:shadow-xl">
+                    <img src= "Imagens/Portão.webp" alt="Portão Automático" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-purple-900 mb-2">Portão Automático</h3>
+                        <p class="text-gray-600 mb-4">Instalação de portão deslizante com controle por biometria em condomínio.</p>
+                        <span class="inline-block bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">Portões</span>
+                    </div>
+                </div>
+                
+                <div class="rounded-lg overflow-hidden shadow-lg transition-all hover:shadow-xl">
+                    <img src="Imagens/Racks.png" alt="App Mobile" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-purple-900 mb-2">Montagem de Racks</h3>
+                        <p class="text-gray-600 mb-4">Montagem de Racks para empresa de terceirizações em Igarassu.</p>
+                        <span class="inline-block bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">Infraestrutura</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-purple-900 mb-4">Entre em Contato</h2>
+                <div class="w-20 h-1 bg-purple-700 mx-auto"></div>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row gap-8">
+                <div class="lg:w-1/2">
+                     
+        <form
+    action="https://getform.io/f/bvryvgjb" method="POST">
+        <input type="hidden" name="_captcha" value="false">
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+            <label for="nome" class="block text-gray-700 font-medium mb-2">Nome</label>
+            <input type="text" id="nome" name="nome" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-700 focus:border-transparent" placeholder="Seu nome">
+        </div>
+         <div>
+        <label for="email" class="block text-gray-700 font-medium mb-2">E-mail</label>
+        <input type="email" id="email" name="email" required
+               class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-700 focus:border-transparent"
+               placeholder="seu@email.com">
+    </div>
+    </div>
+    <div>
+        <label for="telefone" class="block text-gray-700 font-medium mb-2">Telefone</label>
+        <input type="tel" id="telefone" name="telefone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-700 focus:border-transparent" placeholder="(00) 00000-0000">
+    </div>
+    <div>
+        <label for="servico" class="block text-gray-700 font-medium mb-2">Serviço de interesse</label>
+        <select id="servico" name="servico" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-700 focus:border-transparent">
+            <option value="">Selecione um serviço</option>
+            <option value="infraestrutura">Infraestrutura de TI</option>
+            <option value="desenvolvimento">Desenvolvimento Web</option>
+            <option value="automacao">Automação Residencial</option>
+            <option value="seguranca">Segurança Eletrônica</option>
+            <option value="portoes">Portões Automáticos</option>
+            <option value="outros">Outros</option>
+        </select>
+    </div>
+    <div>
+        <label for="mensagem" class="block text-gray-700 font-medium mb-2">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-700 focus:border-transparent" placeholder="Descreva sua necessidade..."></textarea>
+    </div>
+    <button type="submit" class="w-full bg-purple-700 hover:bg-purple-800 text-white font-bold py-3 px-4 rounded-lg transition-all">Enviar Mensagem</button>
+</form>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <div class="bg-purple-50 rounded-lg p-8 h-full">
+                        <h3 class="text-2xl font-bold text-purple-900 mb-6">Informações de Contato</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-map-marker-alt text-purple-700"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-purple-900 mb-1">Endereço</h4>
+                                    <p class="text-gray-700">R. Santina Gomes de Andrade, 58 <br> Centro, Igarassu - PE, 53610-272</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-phone-alt text-purple-700"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-purple-900 mb-1">Telefone</h4>
+                                    <p class="text-gray-700">(81)98986-6613<br></p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-envelope text-purple-700"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-purple-900 mb-1">E-mail</h4>
+                                    <p class="text-gray-700">geneiltonguedes4@gmail.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-clock text-purple-700"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-purple-900 mb-1">Horário de Atendimento</h4>
+                                    <p class="text-gray-700">Segunda a Sexta: 8h às 18h<br>Sábado: 8h às 12h</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8">
+                            <h4 class="font-bold text-purple-900 mb-4">Siga-nos</h4>
+                            <div class="flex space-x-4">
+                                <a href="https://www.facebook.com/SeuPerfil" target="_blank" rel="noopener noreferrer"
+                                class="bg-purple-100 text-purple-700 hover:bg-purple-700 hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition-all">
+                                <i class="fab fa-facebook-f"></i>
+                                </a>
+                                
+                                <a href="https://www.instagram.com/_genn.os/" target="_blank" rel="noopener noreferrer"
+                                class="bg-purple-100 text-purple-700 hover:bg-purple-700 hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition-all">
+                                <i class="fab fa-instagram"></i>
+                                </a>
+                                
+                                <a href="https://www.linkedin.com/in/geneiltonguedes/" target="_blank" rel="noopener noreferrer"
+                                class="bg-purple-100 text-purple-700 hover:bg-purple-700 hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition-all">
+                                <i class="fab fa-linkedin-in"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="h-96 w-full">
+       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.651092787362!2d-34.90575090000001!3d-7.826703299999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ab6ae26502b625%3A0x815580830f412ec4!2sR.%20Santina%20Gomes%20de%20Andrade%2C%2058%20-%20Centro%2C%20Igarassu%20-%20PE%2C%2053610-272!5e0!3m2!1spt-BR!2sbr!4v1754137062322!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        
+                        <span class="text-xl font-bold">GGSF Solutions</span>
+                    </div>
+                    <p class="text-gray-400">Soluções tecnológicas completas para sua empresa ou residência, com qualidade, segurança e inovação.</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Serviços</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-purple-400 transition-all">Infraestrutura de TI</a></li>
+                        <li><a href="#" class="hover:text-purple-400 transition-all">Desenvolvimento Web</a></li>
+                        <li><a href="#" class="hover:text-purple-400 transition-all">Automação Residencial</a></li>
+                        <li><a href="#" class="hover:text-purple-400 transition-all">Segurança Eletrônica</a></li>
+                        <li><a href="#" class="hover:text-purple-400 transition-all">Portões Automáticos</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Links Úteis</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#inicio" class="hover:text-purple-400 transition-all">Início</a></li>
+                        <li><a href="#sobre" class="hover:text-purple-400 transition-all">Sobre</a></li>
+                        <li><a href="#servicos" class="hover:text-purple-400 transition-all">Serviços</a></li>
+                        <li><a href="#portfolio" class="hover:text-purple-400 transition-all">Portfólio</a></li>
+                        <li><a href="#contato" class="hover:text-purple-400 transition-all">Contato</a></li>
+                    </ul>
+                </div>
+                
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm mb-4 md:mb-0">© 2025 GGSF Solutions. Todos os direitos reservados.</p>
+                
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5511987654321" target="_blank" class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg transition-all z-50">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+    <script src="script.js"></script>
+
+</body>
+</html>
